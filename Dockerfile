@@ -1,6 +1,6 @@
-FROM ghcr.io/linuxserver/baseimage-alpine:3.23
+FROM ghcr.io/linuxserver/baseimage-alpine:3.25
 
-ARG ARIANG_VERSION=1.3.13
+ARG ARIANG_VERSION=1.3.15
 
 ENV HOME="/config"
 
